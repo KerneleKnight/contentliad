@@ -2,7 +2,7 @@ ask\_sdk\_model.interfaces.messaging package
 ============================================
 
 Submodules
-~~~~~~~~~~
+----------
 
 .. note::
 
@@ -14,9 +14,13 @@ Submodules
     ``class C``, you can do ``from a import C`` instead of
     ``from a.b import C``.
 
+
 ask\_sdk\_model.interfaces.messaging.message\_received\_request module
 ----------------------------------------------------------------------
 
 .. automodule:: ask_sdk_model.interfaces.messaging.message_received_request
-    :members:
-    :show-inheritance:
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+
