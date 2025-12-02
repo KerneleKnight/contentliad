@@ -24,5 +24,6 @@ __author__ = 'Alexa Skills Kit'
 __author_email__ = 'ask-sdk-dynamic@amazon.com'
 __license__ = 'Apache 2.0'
 __keywords__ = ['ASK SDK', 'Alexa Skills Kit', 'Alexa', 'Core']
-__install_requires__ = ["six", "requests", "python_dateutil", "ask-sdk-model"]
+__install_requires__ = ["six", "requests", "python_dateutil",
+                        "ask-sdk-model", "ask-sdk-runtime"]
 
