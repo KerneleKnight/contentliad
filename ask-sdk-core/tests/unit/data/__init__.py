@@ -15,9 +15,12 @@
 # specific language governing permissions and limitations under the
 # License.
 #
+
 from .model_enum_object import ModelEnumObject
 from .model_test_object_1 import ModelTestObject1
 from .model_test_object_2 import ModelTestObject2
+from .model_test_object_3 import ModelTestObject3
+from .model_test_object_4 import ModelTestObject4
 from .invalid_model_object import InvalidModelObject
 from .model_abstract_parent_object import ModelAbstractParentObject
 from .model_child_objects import ModelChildObject1
